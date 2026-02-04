@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Réservation - Padel Badeli 7yeti</title>
+
+  <link rel="icon" href="../images/logo.png" />
+  
+  
+  
+  <link rel="stylesheet" href="../css/reservationStyle.css">
+  <link rel="stylesheet" href="../css/header.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <nav class="navbar">
+    <a class="navbar-brand" href="#">
+      <img src="../images/logo1.png" alt="Logo" height="45">
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="index1.html">Accueil</a></li>
+      <li><a class="active" href="reservation.html">Réservation</a></li>
+      <li><a href="tournois.html">Tournois</a></li>
+      <li><a href="ContactUs.html">Contactez-nous</a></li>
+      <li><a href="login1.html">Connexion</a></li>
+      <li><a href="sign_up.html">S’inscrire</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="page">
+  <div class="card">
+
+    <div class="header-center">
+      <img src="../images/iconCalendar.jpg" alt="">
+      <h2>Réserver un terrain</h2>
+      <p>Choisissez votre terrain, date et créneau horaire</p>
+    </div>
+
+    <h4 class="section-title">Créneaux disponibles</h4>
+
+    <div class="table-wrapper">
+      <table class="schedule">
+        <thead>
+          <tr>
+            <th>Terrain / Heure</th>
+            <th>09:00</th>
+            <th>10:30</th>
+            <th>12:00</th>
+            <th>13:30</th>
+            <th>15:00</th>
+            <th>16:30</th>
+            <th>18:00</th>
+            <th>19:30</th>
+            <th>21:00</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Terrain 1</th>
+            <td class="free">Libre</td>
+            <td class="reserved">Réservé</td>
+            <td class="free">Libre</td>
+            <td class="free">Libre</td>
+            <td class="reserved">Réservé</td>
+            <td class="free">Libre</td>
+            <td class="free">Libre</td>
+            <td class="free">Libre</td>
+            <td class="free">Libre</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <form class="reservation-form">
+      <label>
+        <img src="../images/iconMap.jpg" class="icon">
+        Terrain
+        <select>
+          <option>Terrain n°1 (Extérieur)</option>
+          <option>Terrain n°2 (Intérieur)</option>
+          <option>Terrain n°3 (Premium)</option>
+        </select>
+      </label>
+
+      <div class="form-row">
+        <label>
+          <img src="../images/iconMiniCalendar.jpg" class="icon">
+          Date
+          <input type="date">
+        </label>
+
+        <label>
+          <img src="../images/iconHour.jpg" class="icon">
+          Heure
+          <input type="time">
+        </label>
+      </div>
+
+      <button class="submitReservation">Vérifier la disponibilité</button>
+    </form>
+
+  </div>
+</section>
+
+</body>
+</html>
+
